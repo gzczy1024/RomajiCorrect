@@ -1,0 +1,11 @@
+# 模型与随工程依赖体积较大，不提交到 Git；请从 Releases 获取
+models/
+work/pylibs/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 运行产物
+_romajilrc/
+*.bak
